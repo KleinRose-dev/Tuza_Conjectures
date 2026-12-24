@@ -1,0 +1,477 @@
+{
+  "title": "Structural Reductions in Triangle Packing and Covering",
+  "mathematical_status": "Tuza conjecture open",
+  "manuscript_pages": 31,
+  "files": [
+    {
+      "file": "Computational_Certificates/actual_budget_examples.py",
+      "bytes": 6364,
+      "sha256": "6023fef424ca4a56290786ab049a1a8c776ffcaa780861946c217ad0aa5f7150"
+    },
+    {
+      "file": "Computational_Certificates/atlas_diagnostic.py",
+      "bytes": 4690,
+      "sha256": "2876d5b6d378849201803469a0a9868cbe4e3f04efdaec00a49844dc0a5ace93"
+    },
+    {
+      "file": "Computational_Certificates/Block_Extension/certificates.json",
+      "bytes": 29961,
+      "sha256": "ae0392c0fedcea9225c44a26ee5d11847b674749217b248a32c358d1890bd843"
+    },
+    {
+      "file": "Computational_Certificates/Block_Extension/check.py",
+      "bytes": 12768,
+      "sha256": "4dbe4359e70a872610367035751583df847e7609508d6b3c546603ec7d33e661"
+    },
+    {
+      "file": "Computational_Certificates/boundary_examples.py",
+      "bytes": 4528,
+      "sha256": "55af5b9c5c34bdc1303a8db09961b2d6690ec31cd77e29e4ceab0f5cce065938"
+    },
+    {
+      "file": "Computational_Certificates/Clique_Systems/source/check_small_graphs.py",
+      "bytes": 6708,
+      "sha256": "e05844e71d4c0306e7eaacdb40fcf4741fe96c71426380a66d9ae718c9278b88"
+    },
+    {
+      "file": "Computational_Certificates/Clique_Systems/source/check_tight_link_types.py",
+      "bytes": 1681,
+      "sha256": "248b8fc42952a5aa8b48f57112d8391e0644479a65daf7bb573dba95abbadd40"
+    },
+    {
+      "file": "Computational_Certificates/Clique_Systems/source/fixed_instances.py",
+      "bytes": 4594,
+      "sha256": "6b594260b08d1831127f4312af5d8a9259ee0d179d7ef68990d1e6a84b3e2f39"
+    },
+    {
+      "file": "Computational_Certificates/Clique_Systems/source/gap_one_core.py",
+      "bytes": 5551,
+      "sha256": "25e2c2d27d92d3d432c4e69c117c17b1cffcbb936d15bbd2355439b155fe446c"
+    },
+    {
+      "file": "Computational_Certificates/Clique_Systems/source/gap_two_core.py",
+      "bytes": 5488,
+      "sha256": "5fae2c3cfcf46f396b9575bc45a20c65560bb473b081c7d62ce3acddf47feb00"
+    },
+    {
+      "file": "Computational_Certificates/Clique_Systems/source/graph_exact.py",
+      "bytes": 2006,
+      "sha256": "63cad9ded639bc380ff89587c4969dfe71df9e845781f2e3b401802e0db11deb"
+    },
+    {
+      "file": "Computational_Certificates/Clique_Systems/source/verify_combined_cone.py",
+      "bytes": 4668,
+      "sha256": "685d31a80e53ab38e7c74dc318f6a557d8b99927bc45c36a4c17345c25abb92b"
+    },
+    {
+      "file": "Computational_Certificates/Clique_Systems/source/wke_certificates.py",
+      "bytes": 4749,
+      "sha256": "48b2c1cd476b720506586c62606054eaa2847057266ef365bfaf277d7e884c46"
+    },
+    {
+      "file": "Computational_Certificates/Clique_Systems/verification/combined-inequality-cone.json",
+      "bytes": 16819,
+      "sha256": "683afac45265302872efd594e0023f72b26b6cbee1f5f63fc8928f12b5bfcbdb"
+    },
+    {
+      "file": "Computational_Certificates/Clique_Systems/verification/fixed-instances.json",
+      "bytes": 14968,
+      "sha256": "b402bd2de8cc2d39a23f443e280ce57e3700c70ec6574e59e13019c7cc66647d"
+    },
+    {
+      "file": "Computational_Certificates/Clique_Systems/verification/gap-one-core-primary.json",
+      "bytes": 32123,
+      "sha256": "ede7e189f514194e747e44729318bce5f24c20304eb2d2b7f2806e82a321f52a"
+    },
+    {
+      "file": "Computational_Certificates/Clique_Systems/verification/gap-two-core-primary.json",
+      "bytes": 35391,
+      "sha256": "32358070d8c37604957327b795af5009416f59cc67db08d6d7362290dd673bcd"
+    },
+    {
+      "file": "Computational_Certificates/Clique_Systems/verification/six-label-independent.json",
+      "bytes": 805,
+      "sha256": "c866c75bc4d7399fad9c4d851bd4465822e675928b9d8ab5aae5ea6648b27fe8"
+    },
+    {
+      "file": "Computational_Certificates/Clique_Systems/verification/six-label-primary.json",
+      "bytes": 398,
+      "sha256": "28b80ba63845f317d7bce4e4898c284ed597a581fa78ac601dc426881bfb199e"
+    },
+    {
+      "file": "Computational_Certificates/Clique_Systems/verification/wke-three-extra-edges.jsonl",
+      "bytes": 1825476,
+      "sha256": "257f80cd8cc8cb6d66758de83c707d95acd3342af3a2a8d150859d9188f4672d"
+    },
+    {
+      "file": "Computational_Certificates/Finite_Augmentation/augmentation_core.jsonl.gz",
+      "bytes": 234818,
+      "sha256": "8b18a908765ac40efeedbdb73c7a860dba8faa1dd68c51282a3d00bf492ccb72"
+    },
+    {
+      "file": "Computational_Certificates/Finite_Augmentation/augmentation_tree.jsonl.gz",
+      "bytes": 6216014,
+      "sha256": "983da8617cdb5d02f96dda450eab7e62071a3d884a2c34ff0c65bfbb653feecf"
+    },
+    {
+      "file": "Computational_Certificates/Finite_Augmentation/check.py",
+      "bytes": 3319,
+      "sha256": "4c7a73199b4abe0f885ca6b32b9f451998a5225dc265efa4a98cd00c99e0e91b"
+    },
+    {
+      "file": "Computational_Certificates/half_integral_terminal.py",
+      "bytes": 3491,
+      "sha256": "c7c39a72178c58a29f2872db0a09cfcf300ad5f0764522cbcccd0a6c5a4c7b5e"
+    },
+    {
+      "file": "Computational_Certificates/interface_profiles.py",
+      "bytes": 4623,
+      "sha256": "da6cff7aa1278e561e28be9add4618e0127d752f73c35755a2b0717542655e37"
+    },
+    {
+      "file": "Computational_Certificates/matching_profiles.py",
+      "bytes": 3853,
+      "sha256": "da9ad7f97bad26787e74efed192162b46fbe1c6ac8f37bc5d742685eb3439b18"
+    },
+    {
+      "file": "Computational_Certificates/Packing_Roots/source/check_components.py",
+      "bytes": 17890,
+      "sha256": "00cb675f64de8d5b4e428e145c36b8b790160c750150b2a67c2aaca89c28011b"
+    },
+    {
+      "file": "Computational_Certificates/Packing_Roots/source/check_extension_profiles.py",
+      "bytes": 4613,
+      "sha256": "2e1b63385491ccc1112712ba59e8d05602ae58667417e7d46115ba96f2a2b4ca"
+    },
+    {
+      "file": "Computational_Certificates/Packing_Roots/source/independent_two.py",
+      "bytes": 3742,
+      "sha256": "e6531a75b74385bed5327591ac11ddd4e28a4db6370dc10a13d906ed9ae48a0f"
+    },
+    {
+      "file": "Computational_Certificates/Packing_Roots/verification/cycle.json",
+      "bytes": 7292,
+      "sha256": "dffa0dac943dda9bcbefae36d76249dc0f4128e7d52832d21786e12c41b8fac9"
+    },
+    {
+      "file": "Computational_Certificates/Packing_Roots/verification/hub.json",
+      "bytes": 9927,
+      "sha256": "b08718109fa540608e15377f5f2a0f77d3bb6c21b9fac7c7e629abecb60ac39a"
+    },
+    {
+      "file": "Computational_Certificates/Packing_Roots/verification/hub_symmetry.json",
+      "bytes": 16273,
+      "sha256": "d09812f47eeac6fda21b2ef93cefd539cf05f264c94bf4ae893676198c7b7eff"
+    },
+    {
+      "file": "Computational_Certificates/Packing_Roots/verification/path.json",
+      "bytes": 9873,
+      "sha256": "70cc1deb4fa7eb7a6f9d467f35dda294b3ce2fc2dfd78ea4b911d3e2adee2aa5"
+    },
+    {
+      "file": "Computational_Certificates/Packing_Roots/verification/path_symmetry_port.json",
+      "bytes": 81982,
+      "sha256": "d4f7110f50eedc59ad68728fccacef37e8f744596a3eade02e4412193983601e"
+    },
+    {
+      "file": "Computational_Certificates/Packing_Roots/verification/two.json",
+      "bytes": 9988,
+      "sha256": "6db160e6bc104b57e5a225d7e8cdaba15a778e5426f036728c10b691e48ef50b"
+    },
+    {
+      "file": "Computational_Certificates/ramsey_cone.py",
+      "bytes": 1028,
+      "sha256": "362ea7cc8261dfd6d2f744e7d66fd6ee54b575d496e8ed375306788eba85127b"
+    },
+    {
+      "file": "Computational_Certificates/rank_two_supports.py",
+      "bytes": 3227,
+      "sha256": "2399d2aacf5c100a012d5212b97ec55d11f097648eae0c41adf91a42debcf7d3"
+    },
+    {
+      "file": "Computational_Certificates/Three_Page_Systems/source/exact_cover.py",
+      "bytes": 456,
+      "sha256": "da2e271bf7cb84d8d11d5a54c580436b63d9081f8004e70b12889ec23046ceb9"
+    },
+    {
+      "file": "Computational_Certificates/Three_Page_Systems/source/exact_packing.py",
+      "bytes": 463,
+      "sha256": "f4def33b4abe957dd93ebb34b3dbe83f327f270e66eb12974f05c20aacd7d572"
+    },
+    {
+      "file": "Computational_Certificates/Three_Page_Systems/source/generate_candidates.py",
+      "bytes": 5146,
+      "sha256": "e6c9220b18cdf009d77b0abeef04ad24c4ae5015da4c81aafcb83007c3e8ab69"
+    },
+    {
+      "file": "Computational_Certificates/Three_Page_Systems/source/verify_enumeration.py",
+      "bytes": 4145,
+      "sha256": "074db2ead4cd139a5f9590f603c8f18ec7479744ea69b1983bed63bfe331af9c"
+    },
+    {
+      "file": "Computational_Certificates/Three_Page_Systems/verification/enumeration/clique_residuals.json",
+      "bytes": 963,
+      "sha256": "f6369ae2752587c9c66602fce8a9472816ea3674e046e28f6817585a492c9954"
+    },
+    {
+      "file": "Computational_Certificates/unique_primal_examples.py",
+      "bytes": 4795,
+      "sha256": "88dc440c1c81e52b20e09519c89e1f4a18475e34d4a3e73a35d48af3265c2471"
+    },
+    {
+      "file": "Exact_Constructions/Physical_Budget_Obstructions.md",
+      "bytes": 10908,
+      "sha256": "5a7f0f3b4e50775474f8c0a6779b1520cfbb22e1734d0360369862ab5384bedb"
+    },
+    {
+      "file": "Exact_Constructions/Ramsey_Cone_and_Exchange_Width.md",
+      "bytes": 2328,
+      "sha256": "fa06d694e908fd17151d18449b85567c2d2a887ceea3ce1c6f8a2d46f60f8cd5"
+    },
+    {
+      "file": "Exact_Constructions/Resource_Identification_Parity_and_Fixed_Packing.md",
+      "bytes": 2179,
+      "sha256": "3b71c3482a2d126d23c8893789837decbc978c74e7ba7fb50187fd5de872e178"
+    },
+    {
+      "file": "Exact_Constructions/Unique_Optimum_Boundary_Obstruction.md",
+      "bytes": 16598,
+      "sha256": "6180e41585488c70a74724c7e47c5e65cb9f416ef21b9ce3ddda88342adb000b"
+    },
+    {
+      "file": "Manuscript.md",
+      "bytes": 119471,
+      "sha256": "46e57390255c9cb69dfb69f4a3c51451dc4f4951114f8835fbdd45f6897737da"
+    },
+    {
+      "file": "Manuscript.pdf",
+      "bytes": 256584,
+      "sha256": "bfc1c60ff3859242bcc3f7829cfe14159ca9f49ea26c3b60eaf0e3ecabada97d"
+    },
+    {
+      "file": "Manuscript.tex",
+      "bytes": 130609,
+      "sha256": "4e1a630d460a780f9b13ee4a49738d2c0acdbf6ddbe7de8733627b6c0e89f604"
+    },
+    {
+      "file": "Mathematical_Audits/Scope_and_Status.md",
+      "bytes": 2844,
+      "sha256": "65c1704c53a107a93f7b6584c3b06831b908b6c087c7521f726d9706673c4c31"
+    },
+    {
+      "file": "Mathematical_Audits/Verification_Record.md",
+      "bytes": 3258,
+      "sha256": "c128d6abd6410cc5138d613d7fcf9f1aa83f802344a7eceab4723e64b94336a3"
+    },
+    {
+      "file": "Open_Problems.md",
+      "bytes": 3230,
+      "sha256": "f973833edf5319de6539887a26289ced962e3e054cb94bab2e3819fbadfce1f9"
+    },
+    {
+      "file": "Proof_Dependency_Graph.md",
+      "bytes": 2635,
+      "sha256": "7a1fc7eb5d299d6c7d7aebd1e6263ba1c05c1c5af9a0cfe85227024067986d43"
+    },
+    {
+      "file": "README.md",
+      "bytes": 1138,
+      "sha256": "c459d5d6a52a79719fe984b0bfef35aef6f331e668268121721fab2b7d3a2ac2"
+    },
+    {
+      "file": "References.bib",
+      "bytes": 2639,
+      "sha256": "3d58db739379aaf58677b25c2a94f6c4843aa1a394ea4083fba3d516dfd58c2a"
+    },
+    {
+      "file": "Reproducibility/README.md",
+      "bytes": 4590,
+      "sha256": "daac42e6545e3f011a217a00619c301aa1b8317f23910cffbe3f4236348ebad8"
+    },
+    {
+      "file": "Reproducibility/requirements.txt",
+      "bytes": 30,
+      "sha256": "d6f2aa28648b65a0b374cd878440c62c54c1b4a0074ac00d46c238205d956b9f"
+    },
+    {
+      "file": "Reproducibility/verify_integrity.py",
+      "bytes": 946,
+      "sha256": "29cc1ff5eacd59310b8ba6e50d83a8e3336e4e17738c04638006c88cf7656eee"
+    },
+    {
+      "file": "Supplementary_Proofs/Block_Extension_and_Codegree.md",
+      "bytes": 20641,
+      "sha256": "c63fcdd5f3f6178d06b410b28e5e29a94cd5952688d35f153bf3b291f279d5dc"
+    },
+    {
+      "file": "Supplementary_Proofs/Book_Configurations/Canonical_Pairs_and_Two_Pages.md",
+      "bytes": 7961,
+      "sha256": "4d22f20c86520a4298dd7eaf9c319c05a4bee2cf0db06544d364539d5bd1419a"
+    },
+    {
+      "file": "Supplementary_Proofs/Book_Configurations/Clique_Interface_Density.md",
+      "bytes": 4659,
+      "sha256": "894e120ac2e7e0634f017d2de1009545c92132a9c53cff2dcd1dd15cdbe4c5cf"
+    },
+    {
+      "file": "Supplementary_Proofs/Book_Configurations/Common_Tip_Binary_Requests.md",
+      "bytes": 7198,
+      "sha256": "472e75a2def4246ab5219188501f5b67d8546507df12bf43754a9e53ef59a0af"
+    },
+    {
+      "file": "Supplementary_Proofs/Book_Configurations/Common_Tip_Incident_Spines.md",
+      "bytes": 7627,
+      "sha256": "b8c548a40bad54b0d76816f42ce197d6bd3c208912edf37587e671062fbc7975"
+    },
+    {
+      "file": "Supplementary_Proofs/Book_Configurations/Cyclic_Binary_Requests.md",
+      "bytes": 6538,
+      "sha256": "e2542e20d1d8c8511f5989affc03adf8dc10b759872ab4fd1bb34656b266eaf5"
+    },
+    {
+      "file": "Supplementary_Proofs/Book_Configurations/Exact_Request_Profiles.md",
+      "bytes": 5644,
+      "sha256": "c80c46493906044381fc7f2b5689b98d96e4b87c67a235c3bcb4cea8e992a4e9"
+    },
+    {
+      "file": "Supplementary_Proofs/Book_Configurations/Four_Books_Multiple_Traces.md",
+      "bytes": 6035,
+      "sha256": "68da652cb303aac3606e0cbf4d382dec494900215746899afc4bd80f69cd6267"
+    },
+    {
+      "file": "Supplementary_Proofs/Book_Configurations/Four_Books_No_Common_Vertex.md",
+      "bytes": 4698,
+      "sha256": "020c0524c4fe6f008aca6667f2b5e06b8b63669a043ec70ba6c732f2911a1615"
+    },
+    {
+      "file": "Supplementary_Proofs/Book_Configurations/Four_Private_Page_Switch.md",
+      "bytes": 5408,
+      "sha256": "881ff50551932919d142dd91d236f07a24f7afdbec4d4777265cdde94c0a688d"
+    },
+    {
+      "file": "Supplementary_Proofs/Book_Configurations/Long_Private_Books.md",
+      "bytes": 4938,
+      "sha256": "7fa0371293b205f2fa3085c1a6b21179396ef1732ae00a1cc31fdf536914e6ad"
+    },
+    {
+      "file": "Supplementary_Proofs/Book_Configurations/One_Short_Root_and_Common_Separators.md",
+      "bytes": 5383,
+      "sha256": "3373e38d63cc3d31ceb5cad416abd96b4440bdd33da71e32fd8ddbb3f6a30516"
+    },
+    {
+      "file": "Supplementary_Proofs/Book_Configurations/Pinned_Cover_Gluing.md",
+      "bytes": 3777,
+      "sha256": "ffd69af773b1930d7a2a4edfe5331b954044bfff33122f20e446404cb38f1478"
+    },
+    {
+      "file": "Supplementary_Proofs/Book_Configurations/Residual_Page_Augmentation.md",
+      "bytes": 5332,
+      "sha256": "cd06409449263763d479d2db85650f4e905b692d6fb67623d56e7475c6f2d620"
+    },
+    {
+      "file": "Supplementary_Proofs/Book_Configurations/Short_Root_Deletion.md",
+      "bytes": 3819,
+      "sha256": "251335098307c7a48abdaa84e59f2ccb6b6ff07cca8dadd637c1e98b0b5acbe5"
+    },
+    {
+      "file": "Supplementary_Proofs/Book_Configurations/Short_Root_Savings.md",
+      "bytes": 10764,
+      "sha256": "f0ca35180d8e913c05723501599f3701b65c2df82823e5660a1cb30a14227e7c"
+    },
+    {
+      "file": "Supplementary_Proofs/Book_Configurations/Simultaneous_Residuals.md",
+      "bytes": 4244,
+      "sha256": "5f1e6b1e38b9bee0b62d6cba3197f4de651538496342871bdfdd80448fdf94f3"
+    },
+    {
+      "file": "Supplementary_Proofs/Book_Configurations/Single_Crossing_Gluing.md",
+      "bytes": 6167,
+      "sha256": "060aeb7d2240776f92c073f01cd4ba158a0f66b1442795d2eb2a4c0cc8176179"
+    },
+    {
+      "file": "Supplementary_Proofs/Book_Configurations/Three_Books_Common_Vertex.md",
+      "bytes": 23686,
+      "sha256": "1cd43559ce564cf107b5acabf60d294441978b54b9da3a3584d192362b19c655"
+    },
+    {
+      "file": "Supplementary_Proofs/Book_Configurations/Three_Books_No_Common_Vertex.md",
+      "bytes": 28911,
+      "sha256": "196f3f1bb3d10bac89c371272657d6fe8180f25d677dfb236852c4b515640433"
+    },
+    {
+      "file": "Supplementary_Proofs/Book_Configurations/Two_Book_Unit_Deficit.md",
+      "bytes": 25166,
+      "sha256": "90f7f867b2c32e62afbd50a72556dac6f8cc9daa1c400986c2550200adfa878e"
+    },
+    {
+      "file": "Supplementary_Proofs/Clique_Partitions.md",
+      "bytes": 5340,
+      "sha256": "1e73390bb7cdcef137b1c448478af2954b6ab0c85b3d66835ad339621f3a92e7"
+    },
+    {
+      "file": "Supplementary_Proofs/Clique_System_Classification.md",
+      "bytes": 13590,
+      "sha256": "22e6d413122e4c4f30829dcbf211f97861df27233dfff730f9197ee18652f082"
+    },
+    {
+      "file": "Supplementary_Proofs/Compatible_Packing_Certificates.md",
+      "bytes": 3044,
+      "sha256": "eb8c9d31014cf4c2cf9424ed0ee929dc3687201073bf3fd5f5150b01322acefc"
+    },
+    {
+      "file": "Supplementary_Proofs/Foundations_and_List_Systems.md",
+      "bytes": 7554,
+      "sha256": "610f7d7b329f4e9b6a79b23ce4d1eb5a35a09bc16c605b097b4f460669a323ea"
+    },
+    {
+      "file": "Supplementary_Proofs/Packing_Exchange_Graphs.md",
+      "bytes": 5251,
+      "sha256": "08b548463cbdf12a05609027ef58111c7ea222983298e6c3bc0150cac42812a4"
+    },
+    {
+      "file": "Supplementary_Proofs/Packing_Roots/Clique_Leaf_Transfers.md",
+      "bytes": 8055,
+      "sha256": "c3f78715f2d1ba8b6842c5e8dd536bcd1fdcfef77dbc5de04ea6896e0f5f97f9"
+    },
+    {
+      "file": "Supplementary_Proofs/Packing_Roots/Finite_Root_Classification.md",
+      "bytes": 9984,
+      "sha256": "8406d48ce38e6e2cba807a9f38001b97f489e053a7f16a63e6834288cbb3b88d"
+    },
+    {
+      "file": "Supplementary_Proofs/Packing_Roots/Four_Root_Propagation.md",
+      "bytes": 11852,
+      "sha256": "e598fdfc3e552b4ee9e7a7bcf69a183d119f8a1653cb542a07bd32e5c3503927"
+    },
+    {
+      "file": "Supplementary_Proofs/Packing_Roots/Private_Pages.md",
+      "bytes": 2653,
+      "sha256": "c91a06570f3edcb33167f91025ef23aa7b1ed104bcbf8f5d6f6e3dd7b201e45f"
+    },
+    {
+      "file": "Supplementary_Proofs/Private_Edges_and_Restoration.md",
+      "bytes": 10451,
+      "sha256": "e3715a8b153e0c9ed7e31f357d50efabe6e4886558cf0ab6cb977ac12a67c600"
+    },
+    {
+      "file": "Supplementary_Proofs/Separator_Queries_and_Colored_Triangles.md",
+      "bytes": 4532,
+      "sha256": "8af12f84ef6988e8965fc2b92ff361b1af422c4ea5805eeb117fa16b0d78acec"
+    },
+    {
+      "file": "Supplementary_Proofs/Standard_Block_Augmentation.md",
+      "bytes": 5810,
+      "sha256": "b57d111c43488d7a0d774d2304cd531fb012c503533192ba913cc44b0ceccdb9"
+    },
+    {
+      "file": "Supplementary_Proofs/Three_Page_Standard_Residuals.md",
+      "bytes": 4341,
+      "sha256": "caa5b61a06ebf192eec9c00259a465a72a22b8241f296b0667aa4a35c5f6fa95"
+    },
+    {
+      "file": "Theorem_Index.md",
+      "bytes": 5173,
+      "sha256": "62190160fe552db1ea2e46daee6d7c7c2afac0945889be77d901b3a373ce1117"
+    }
+  ]
+}
